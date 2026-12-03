@@ -1,0 +1,14 @@
+# Core pipeline (tested with pandas 3.0 on Python 3.12 and pandas 2.2 - see README)
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+scipy>=1.10
+
+# SQL step (needs a running PostgreSQL 13+ server)
+psycopg2-binary>=2.9
+
+# Notebook (optional)
+jupyter>=1.0
+nbformat>=5.9
+nbconvert>=7.0
+ipykernel>=6.25

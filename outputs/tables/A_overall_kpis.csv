@@ -1,0 +1,23 @@
+kpi,value,unit,definition
+Total orders placed,99441.0,count,All distinct order_id in orders table (any status).
+Sale orders,98207.0,count,Orders whose status is not canceled/unavailable.
+Sale orders with item rows,98199.0,count,Sale orders that have >=1 order_items row (denominator for order-level averages).
+Product revenue (R$),13494400.740000002,R$,SUM(price) of items on sale orders. Excludes freight. HEADLINE REVENUE.
+Freight revenue (R$),2241126.29,R$,SUM(freight_value) of items on sale orders. Shipping charged to customers.
+Total order value (R$),15735527.03,R$,Product revenue + freight on sale orders.
+Total payment value (R$),15739137.01,R$,SUM(payment_value) on sale orders. Can exceed order value (instalment effects) - see reconciliation.
+Gross product value incl. cancelled/unavailable (R$),13591643.700000003,R$,SUM(price) over every item row regardless of order status.
+Total items sold,112101.0,count,Item rows on sale orders.
+Average order value - product only (R$),137.41892218861702,R$,Product revenue / sale orders with items.
+Average order value - incl. freight (R$),160.2412145744865,R$,Total order value / sale orders with items.
+Average payment per order (R$),160.26655204366332,R$,Total payment value / sale orders that have payment rows.
+Average items per order,1.1415696697522377,items,Item rows / sale orders with items.
+Unique customers (customer_unique_id),94990.0,count,Distinct real people with >=1 sale order. NOT customer_id.
+Customer records (customer_id),98207.0,count,Distinct customer_id on sale orders (one per order).
+Unique sellers,3053.0,count,Distinct sellers with >=1 item on a sale order.
+Unique products,32729.0,count,Distinct products sold on sale orders.
+Average review score (1 review per order),4.086386346822333,score,"Mean of the latest review per order, all reviewed orders."
+Reviewed orders,98673.0,count,Orders with >=1 review.
+Cancellation rate,0.006285133898492574,ratio,canceled orders / total orders placed.
+Unavailable rate,0.006124234470691163,ratio,unavailable orders / total orders placed.
+Delivered share of orders,0.9702034372140264,ratio,delivered orders / total orders placed.

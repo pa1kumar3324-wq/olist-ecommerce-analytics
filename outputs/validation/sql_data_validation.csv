@@ -1,0 +1,30 @@
+ord,check_name,expected,actual,status
+1,row count: customers,99441,99441,PASS
+2,row count: orders,99441,99441,PASS
+3,row count: order_items,112650,112650,PASS
+4,row count: order_payments,103886,103886,PASS
+5,row count: order_reviews,99224,99224,PASS
+6,row count: products,32951,32951,PASS
+7,row count: sellers,3095,3095,PASS
+10,orders without a matching customer,0,0,PASS
+11,items without a matching order/product/seller,0,0,PASS
+12,customer_unique_id < customer_id count (customer_id is per order),INFO,96096 persons / 99441 customer_id,INFO
+20,orders with NO item rows (mostly unavailable/canceled),INFO,775,INFO
+21,orders with NO payment row,INFO,1,INFO
+22,orders with more than one review,INFO,547,INFO
+23,review_id values reused across different orders,INFO,789,INFO
+24,"delivered orders missing customer-delivery timestamp (excluded from delivery KPIs, not imputed)",INFO,8,INFO
+25,delivered orders missing approval timestamp (not imputed),INFO,14,INFO
+26,carrier date before purchase date (timestamp anomaly),INFO,166,INFO
+27,customer delivery before carrier pickup (timestamp anomaly),INFO,23,INFO
+28,customer delivery before purchase (impossible),0,0,PASS
+29,"products with no category (shown as ""unknown"")",INFO,610,INFO
+30,product categories missing from translation table,0,0,PASS
+31,customer zip prefixes with no geolocation record,INFO,279,INFO
+32,payments with payment_type not_defined (value 0),INFO,3,INFO
+40,orders where |payments - (price+freight)| > R$0.05,INFO,260,INFO
+41,naive items JOIN payments: SUM(price) inflation vs true (>0 proves the join-multiplication risk),INFO,617471.64,INFO
+42,naive items JOIN reviews: SUM(price) distortion vs true (non-zero proves the risk; negative = unreviewed orders drop out),INFO,-64418.93,INFO
+43,v_order_summary rows = orders (no multiplication),99441,99441,PASS
+44,v_order_summary product_revenue = SUM(order_items.price),EQUAL,EQUAL,PASS
+45,v_order_items_enriched rows = order_items,112650,112650,PASS

@@ -1,0 +1,65 @@
+area,check,python,sql_or_raw,abs_diff,tolerance,status
+Headline KPIs,sale orders,98207.0,98207.0,0.0,0.0,PASS
+Headline KPIs,total orders,99441.0,99441.0,0.0,0.0,PASS
+Headline KPIs,product revenue,13494400.740000002,13494400.74,1.862645149230957e-09,0.01,PASS
+Headline KPIs,freight revenue,2241126.29,2241126.29,0.0,0.01,PASS
+Headline KPIs,total order value,15735527.03,15735527.03,0.0,0.01,PASS
+Headline KPIs,total payment value,15739137.01,15739137.01,0.0,0.01,PASS
+Headline KPIs,items sold,112101.0,112101.0,0.0,0.0,PASS
+Headline KPIs,AOV (product),137.41892218861702,137.42,0.0010778113829701397,0.01,PASS
+Headline KPIs,AOV (incl. freight),160.2412145744865,160.24,0.0012145744864824337,0.01,PASS
+Headline KPIs,items per order,1.1415696697522377,1.1416,3.0330247762222484e-05,0.001,PASS
+Headline KPIs,unique customers,94990.0,94990.0,0.0,0.0,PASS
+Headline KPIs,unique sellers,3053.0,3053.0,0.0,0.0,PASS
+Headline KPIs,unique products,32729.0,32729.0,0.0,0.0,PASS
+Headline KPIs,avg review score,4.086386346822333,4.0864,1.3653177667549699e-05,0.001,PASS
+Headline KPIs,cancellation rate (%),0.6285133898492574,0.6285,1.3389849257472441e-05,0.001,PASS
+Raw-file check,product revenue straight from raw CSVs,13494400.740000002,13494400.740000002,0.0,0.01,PASS
+Raw-file check,total orders straight from raw CSV,99441,99441.0,0.0,0.0,PASS
+Raw-file check,all-status gross item price from raw CSV,13591643.7,13591643.7,0.0,0.01,PASS
+Source fidelity,customers: processed == raw (shape and every value),1,1.0,0.0,0.0,PASS
+Source fidelity,order_items: processed == raw (shape and every value),1,1.0,0.0,0.0,PASS
+Source fidelity,order_payments: processed == raw (shape and every value),1,1.0,0.0,0.0,PASS
+Source fidelity,order_reviews: processed == raw (shape and every value),1,1.0,0.0,0.0,PASS
+Source fidelity,sellers: processed == raw (shape and every value),1,1.0,0.0,0.0,PASS
+Monthly,months compared,24,24.0,0.0,0.0,PASS
+Monthly,max abs diff in monthly orders,0,0.0,0.0,0.0,PASS
+Monthly,max abs diff in monthly revenue (R$),0.0,0.0,0.0,0.01,PASS
+Monthly,max abs diff in monthly AOV (R$),0.0046177455357110375,0.0,0.0046177455357110375,0.01,PASS
+Monthly,sum of monthly revenue == total revenue,13494400.74,13494400.740000002,1.862645149230957e-09,0.01,PASS
+Categories,category count,74,74.0,0.0,0.0,PASS
+Categories,sum of category revenue == total revenue (Python),13494400.739999998,13494400.740000002,3.725290298461914e-09,0.01,PASS
+Categories,sum of category revenue == total revenue (SQL),13494400.739999998,13494400.740000002,3.725290298461914e-09,0.05,PASS
+Categories,max abs diff category revenue (R$),0.0,0.0,0.0,0.01,PASS
+Categories,max abs diff category order counts,0,0.0,0.0,0.0,PASS
+Categories,max abs diff category avg review,0.0004993701637578951,0.0,0.0004993701637578951,0.002,PASS
+Customers,repeat customers,2888,2888.0,0.0,0.0,PASS
+Customers,one-time customers,92102,92102.0,0.0,0.0,PASS
+Customers,revenue share of repeat customers (%),5.561539444840883,5.56,0.0015394448408834194,0.01,PASS
+Customers,median days between 1st and 2nd order,28.117604166666666,28.1,0.017604166666664867,0.06,PASS
+Customers,customer_id records minus persons == identity re-use (SQL internal),3345,3345.0,0.0,0.0,PASS
+Customers,max abs diff 1-month cohort retention (pp),0.0043601711396399345,0.0,0.0043601711396399345,0.01,PASS
+Geography,states compared,27,27.0,0.0,0.0,PASS
+Geography,max abs diff state revenue (R$),0.0,0.0,0.0,0.01,PASS
+Geography,max abs diff state orders,0,0.0,0.0,0.0,PASS
+Delivery,orders measured,96470,96470.0,0.0,0.0,PASS
+Delivery,avg delivery days,12.558217098051976,12.558,0.00021709805197644982,0.001,PASS
+Delivery,median delivery days,10.217476851851853,10.217,0.0004768518518520892,0.001,PASS
+Delivery,p90 delivery days,23.09637731481482,23.096,0.0003773148148198402,0.001,PASS
+Delivery,avg estimated days,23.736342826905506,23.736,0.00034282690550568873,0.001,PASS
+Delivery,late rate % (calendar-date rule),6.7730900798175595,6.773,9.007981755981831e-05,0.001,PASS
+Delivery,late rate % (strict timestamp),8.112366538820359,8.112,0.0003665388203586417,0.001,PASS
+Delivery,excluded: delivered but no customer timestamp,8,8.0,0.0,0.0,PASS
+Delivery,max abs diff state avg delivery days,0.004782876767773558,0.0,0.004782876767773558,0.01,PASS
+Delivery,max abs diff state late rate (pp),0.0049260042283307826,0.0,0.0049260042283307826,0.01,PASS
+Satisfaction,max abs diff review-score counts,0,0.0,0.0,0.0,PASS
+Satisfaction,max abs diff orders per delay bucket,0,0.0,0.0,0.0,PASS
+Satisfaction,max abs diff avg review per delay bucket,0.0004081466867811301,0.0,0.0004081466867811301,0.001,PASS
+Payments,max abs diff total value by method (R$),0.0,0.0,0.0,0.01,PASS
+Payments,max abs diff distinct orders by method,0,0.0,0.0,0.0,PASS
+Payments,orders compared in reconciliation,98665,98665.0,0.0,0.0,PASS
+Payments,orders matching items+freight within R$0.05,98405,98405.0,0.0,0.0,PASS
+Payments,orders paid more than items+freight,241,241.0,0.0,0.0,PASS
+Sellers,top-decile seller revenue share (%),67.50012012760192,67.5,0.0001201276019173747,0.2,PASS
+Join safety,SQL integrity checks failing,0,0.0,0.0,0.0,PASS
+Join safety,"naive items-JOIN-payments inflates SUM(price) (R$, proves why pre-aggregation is used)",n/a,617471.64,,,PASS

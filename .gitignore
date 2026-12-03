@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Secrets / local config
+.env
+*.env
+# Large source data: download from Kaggle (see README) instead of committing
+data/raw/*.csv
+# Regenerable intermediate data (recreate with run_all)
+data/processed/*.csv
+powerbi/data/*.csv
+outputs/sql_results/
+# Power BI local files
+*.pbix.bak
+*.pbit.bak
